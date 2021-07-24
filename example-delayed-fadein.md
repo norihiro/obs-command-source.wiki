@@ -8,7 +8,12 @@ When a scene transited to the program, a scene is fade-in a little later.
 The scene has a command-source with pointing this sci
 | Property | Value | 
 |----------|-------|
-| Active | `~/delayed-fadein.sh scene-item-name` |
+| Shown | ` ` |
+| Hidden | ` ` |
+| Activated | `~/delayed-fadein.sh scene-item-name` |
+| Deactivated | ` ` |
+| Shown in preview | ` ` |
+| Hidden from preview | ` ` |
 
 File `~/delayed-fadein.sh`:
 ```
